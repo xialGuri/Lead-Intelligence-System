@@ -464,9 +464,3 @@ lead-intelligence-copilot/
 - **Real-time ingestion**: Replace JSON file loads with a streaming pipeline
   (Kafka / Pub/Sub) for live event detection.
 - **Multi-tenant**: Per-firm advisor coverage maps, custom weight profiles.
-
----
-
-## License
-
-MIT
