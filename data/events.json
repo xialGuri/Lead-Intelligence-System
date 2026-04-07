@@ -1,0 +1,108 @@
+[
+  {
+    "event_id": "e_001",
+    "person_id": "p_001",
+    "event_type": "ipo",
+    "event_date": "2026-03-24",
+    "source": "sec_filing",
+    "raw_payload": {
+      "ticker": "NMBS",
+      "offering_size_usd": 850000000
+    },
+    "notional_value": 45000000.0
+  },
+  {
+    "event_id": "e_002",
+    "person_id": "p_006",
+    "event_type": "ipo",
+    "event_date": "2026-03-24",
+    "source": "sec_filing",
+    "raw_payload": {
+      "ticker": "NMBS",
+      "offering_size_usd": 850000000
+    },
+    "notional_value": 18000000.0
+  },
+  {
+    "event_id": "e_003",
+    "person_id": "p_002",
+    "event_type": "acquisition",
+    "event_date": "2026-04-01",
+    "source": "press_release",
+    "raw_payload": {
+      "acquirer": "Pfizer",
+      "deal_size_usd": 2100000000
+    },
+    "notional_value": 180000000.0
+  },
+  {
+    "event_id": "e_004",
+    "person_id": "p_003",
+    "event_type": "job_change",
+    "event_date": "2026-04-03",
+    "source": "linkedin",
+    "raw_payload": {
+      "from": "Helios Cloud",
+      "to": "Nimbus Robotics"
+    },
+    "notional_value": null
+  },
+  {
+    "event_id": "e_005",
+    "person_id": "p_004",
+    "event_type": "executive_promotion",
+    "event_date": "2026-03-16",
+    "source": "press_release",
+    "raw_payload": {
+      "new_title": "Managing Partner"
+    },
+    "notional_value": null
+  },
+  {
+    "event_id": "e_006",
+    "person_id": "p_005",
+    "event_type": "real_estate_sale",
+    "event_date": "2026-03-06",
+    "source": "public_records",
+    "raw_payload": {
+      "property": "Greenwich estate",
+      "sale_price_usd": 22000000
+    },
+    "notional_value": 22000000.0
+  },
+  {
+    "event_id": "e_007",
+    "person_id": "p_008",
+    "event_type": "company_funding",
+    "event_date": "2026-03-30",
+    "source": "press_release",
+    "raw_payload": {
+      "round": "Series C",
+      "amount_usd": 150000000,
+      "founder_secondary_usd": 15000000
+    },
+    "notional_value": 15000000.0
+  },
+  {
+    "event_id": "e_008",
+    "person_id": "p_007",
+    "event_type": "secondary_sale",
+    "event_date": "2026-01-05",
+    "source": "crm",
+    "raw_payload": {
+      "note": "Sold $2M of Helios shares"
+    },
+    "notional_value": 2000000.0
+  },
+  {
+    "event_id": "e_009",
+    "person_id": "p_001",
+    "event_type": "referral",
+    "event_date": "2026-04-04",
+    "source": "crm",
+    "raw_payload": {
+      "referred_by": "adv_001"
+    },
+    "notional_value": null
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "preferences": {
+    "coworkWebSearchEnabled": true,
+    "ccdScheduledTasksEnabled": true,
+    "sidebarMode": "task",
+    "coworkScheduledTasksEnabled": true
+  },
+  "mcpServers": {
+    "lead-intelligence": {
+      "command": "/Users/donghyeonna/Lead analysis/run_mcp_server.sh",
+      "args": [],
+      "env": {}
+    }
+  }
+}

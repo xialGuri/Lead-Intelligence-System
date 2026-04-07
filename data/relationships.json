@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "adv_001",
+    "target_id": "p_001",
+    "relationship_type": "same_school",
+    "strength": 0.7,
+    "context": "Stanford alumni network"
+  },
+  {
+    "source_id": "adv_003",
+    "target_id": "p_005",
+    "relationship_type": "same_company",
+    "strength": 0.85,
+    "context": "Bain Capital, overlap 2010-2013"
+  },
+  {
+    "source_id": "adv_003",
+    "target_id": "p_002",
+    "relationship_type": "same_school",
+    "strength": 0.65,
+    "context": "MIT alumni"
+  },
+  {
+    "source_id": "adv_002",
+    "target_id": "p_004",
+    "relationship_type": "same_company",
+    "strength": 0.9,
+    "context": "JP Morgan, direct colleagues 2015-2018"
+  },
+  {
+    "source_id": "p_001",
+    "target_id": "p_006",
+    "relationship_type": "same_company",
+    "strength": 0.95,
+    "context": "Nimbus Robotics exec team"
+  },
+  {
+    "source_id": "adv_001",
+    "target_id": "p_001",
+    "relationship_type": "referral",
+    "strength": 1.0,
+    "context": "Warm referral via mutual contact"
+  },
+  {
+    "source_id": "adv_003",
+    "target_id": "p_008",
+    "relationship_type": "same_school",
+    "strength": 0.6,
+    "context": "MIT alumni"
+  }
+]

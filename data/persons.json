@@ -1,0 +1,182 @@
+[
+  {
+    "person_id": "adv_001",
+    "name": "Sarah Chen",
+    "title": "Senior Wealth Advisor",
+    "company": "Cerity Partners",
+    "seniority": "Partner",
+    "city": "San Francisco",
+    "estimated_net_worth": null,
+    "schools": [
+      "Stanford"
+    ],
+    "past_companies": [
+      "Goldman Sachs",
+      "Morgan Stanley"
+    ],
+    "is_advisor": true
+  },
+  {
+    "person_id": "adv_002",
+    "name": "David Kim",
+    "title": "Wealth Advisor",
+    "company": "Cerity Partners",
+    "seniority": "Director",
+    "city": "New York",
+    "estimated_net_worth": null,
+    "schools": [
+      "Wharton"
+    ],
+    "past_companies": [
+      "JP Morgan"
+    ],
+    "is_advisor": true
+  },
+  {
+    "person_id": "adv_003",
+    "name": "Priya Natarajan",
+    "title": "Senior Wealth Advisor",
+    "company": "Cerity Partners",
+    "seniority": "Partner",
+    "city": "Palo Alto",
+    "estimated_net_worth": null,
+    "schools": [
+      "MIT",
+      "Harvard Business School"
+    ],
+    "past_companies": [
+      "Bain Capital"
+    ],
+    "is_advisor": true
+  },
+  {
+    "person_id": "p_001",
+    "name": "Michael Torres",
+    "title": "CTO",
+    "company": "Nimbus Robotics",
+    "seniority": "C-suite",
+    "city": "San Francisco",
+    "estimated_net_worth": 8000000.0,
+    "schools": [
+      "Stanford"
+    ],
+    "past_companies": [
+      "Google",
+      "Tesla"
+    ],
+    "is_advisor": false
+  },
+  {
+    "person_id": "p_002",
+    "name": "Jennifer Walsh",
+    "title": "Founder & CEO",
+    "company": "Lattice Bio",
+    "seniority": "C-suite",
+    "city": "Boston",
+    "estimated_net_worth": 25000000.0,
+    "schools": [
+      "MIT"
+    ],
+    "past_companies": [
+      "Genentech"
+    ],
+    "is_advisor": false
+  },
+  {
+    "person_id": "p_003",
+    "name": "Arjun Mehta",
+    "title": "VP Engineering",
+    "company": "Helios Cloud",
+    "seniority": "VP",
+    "city": "San Francisco",
+    "estimated_net_worth": 3500000.0,
+    "schools": [
+      "Stanford"
+    ],
+    "past_companies": [
+      "Amazon"
+    ],
+    "is_advisor": false
+  },
+  {
+    "person_id": "p_004",
+    "name": "Elena Rodriguez",
+    "title": "Managing Director",
+    "company": "Evergreen Capital",
+    "seniority": "Partner",
+    "city": "New York",
+    "estimated_net_worth": 15000000.0,
+    "schools": [
+      "Wharton"
+    ],
+    "past_companies": [
+      "JP Morgan",
+      "Blackstone"
+    ],
+    "is_advisor": false
+  },
+  {
+    "person_id": "p_005",
+    "name": "Thomas Blackwood",
+    "title": "Retired",
+    "company": null,
+    "seniority": "Retired",
+    "city": "Greenwich",
+    "estimated_net_worth": 40000000.0,
+    "schools": [
+      "Harvard Business School"
+    ],
+    "past_companies": [
+      "Bain Capital"
+    ],
+    "is_advisor": false
+  },
+  {
+    "person_id": "p_006",
+    "name": "Lauren Hayashi",
+    "title": "Chief Product Officer",
+    "company": "Nimbus Robotics",
+    "seniority": "C-suite",
+    "city": "San Francisco",
+    "estimated_net_worth": 6000000.0,
+    "schools": [
+      "Berkeley"
+    ],
+    "past_companies": [
+      "Meta"
+    ],
+    "is_advisor": false
+  },
+  {
+    "person_id": "p_007",
+    "name": "Robert Chen",
+    "title": "SVP Sales",
+    "company": "Helios Cloud",
+    "seniority": "SVP",
+    "city": "Austin",
+    "estimated_net_worth": 2800000.0,
+    "schools": [
+      "UT Austin"
+    ],
+    "past_companies": [
+      "Oracle"
+    ],
+    "is_advisor": false
+  },
+  {
+    "person_id": "p_008",
+    "name": "Natasha Volkov",
+    "title": "Founder",
+    "company": "Orchid AI",
+    "seniority": "C-suite",
+    "city": "Palo Alto",
+    "estimated_net_worth": 12000000.0,
+    "schools": [
+      "MIT"
+    ],
+    "past_companies": [
+      "OpenAI"
+    ],
+    "is_advisor": false
+  }
+]

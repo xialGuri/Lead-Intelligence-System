@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "lead-intelligence": {
+      "command": "/Users/donghyeonna/Lead analysis/run_mcp_server.sh",
+      "args": [],
+      "env": {}
+    }
+  }
+}

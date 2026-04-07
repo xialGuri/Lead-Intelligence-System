@@ -1,0 +1,9 @@
+pydantic>=2.5
+pandas>=2.0
+numpy>=1.24
+networkx>=3.2
+anthropic>=0.39
+mcp>=1.0
+python-dateutil>=2.8
+streamlit>=1.55
+plotly>=6.0
